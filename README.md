@@ -1,5 +1,7 @@
 # Super Borós — Aventura Pixel
 
+![Arte conceitual do Super Borós — menu e três fases](assets/concept.png)
+
 Protótipo independente de plataforma 2D inspirado em clássicos de 8/16 bits. Não é um produto oficial da Nintendo. A arte conceitual foi gerada para o projeto; os sprites de gameplay são desenhados em Canvas e os sons são sintetizados com Web Audio. Não inclui ROM, sprites extraídos nem gravações originais do Super Mario Bros.
 
 ## Executar
